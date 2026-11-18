@@ -47,3 +47,4 @@ tasks.withType<JavaCompile> {
 tasks.named<JavaExec>("run") {
     jvmArgs("-XstartOnFirstThread")
 }
+
